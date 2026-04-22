@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Latihan 1</title>
+</head>
+<body>
+
+<h2>Latihan Sapaan</h2>
+
+<input type="text" id="chelsieim" placeholder="chelsieim
+<button onclick="sapaUser()">Sapa</button>
+
+<p id="hasil"></p>
+
+<script>
+function sapaUser() {
+let nama = document.getElementById("chelsieim").value;
+document.getElementById("hasil").innerHTML = "Halo, " + chelsieim + "!";
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Latihan 2</title>
+</head>
+<body>
+
+<h2>Cek Genap / Ganjil</h2>
+
+<input type="number" id="angka" placeholder="Masukkan angka">
+<button onclick="cekAngka()">Cek</button>
+
+<p id="hasil"></p>
+
+<script>
+function cekAngka() {
+let angka = document.getElementById("angka").value;
+
+if (angka % 2 == 0) {
+document.getElementById("hasil").innerHTML = "Bilangan Genap";
+} else {
+document.getElementById("hasil").innerHTML = "Bilangan Ganjil";
+}
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Latihan 3</title>
+</head>
+<body>
+
+<h2>Kalkulator Penjumlahan</h2>
+
+<input type="number" id="angka1" placeholder="Angka 1">
+<input type="number" id="angka2" placeholder="Angka 2">
+<button onclick="jumlahkan()">Jumlahkan</button>
+
+<p id="hasil"></p>
+
+<script>
+function jumlahkan() {
+let angka1 = parseInt(document.getElementById("angka1").value);
+let angka2 = parseInt(document.getElementById("angka2").value);
+let hasil = angka1 + angka2;
+
+document.getElementById("hasil").innerHTML = "Hasil: " + hasil;
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Latihan 4</title>
+</head>
+<body>
+
+<h2>Perulangan Angka</h2>
+
+<input type="number" id="batas" placeholder="Masukkan angka">
+<button onclick="tampilkanAngka()">Tampilkan</button>
+
+<p id="hasil"></p>
+
+<script>
+function tampilkanAngka() {
+let batas = parseInt(document.getElementById("batas").value);
+let output = "";
+
+for (let i = 1; i <= batas; i++) {
+output += i + " ";
+}
+
+document.getElementById("hasil").innerHTML = output;
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Latihan 5</title>
+</head>
+<body>
+<h2>Hitung Diskon Belanja</h2>
+
+<input type="number" id="belanja" placeholder="Masukkan total belanja">
+<button onclick="hitungDiskon()">Hitung</button>
+<p id="hasil"></p>
+<script>
+function hitungDiskon() {
+let belanja = parseInt(document.getElementById("belanja").value);
+let diskon = 0;
+let totalBayar = belanja;
+if (belanja >= 100000) {
+diskon = belanja * 0.1;
+totalBayar = belanja - diskon;
+}
+
+document.getElementById("hasil").innerHTML =
+"Diskon: Rp " + diskon + "<br>Total Bayar: Rp " + totalBayar;
+}
+</script>
+</body>
+</html>
